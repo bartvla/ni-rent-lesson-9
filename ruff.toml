@@ -1,0 +1,14 @@
+line-length = 100
+
+[lint]
+select = ["ALL"]
+ignore = [
+    "CPY001",          # nagłówek z prawami autorskimi - niepotrzebny w projekcie na zajęcia
+    "D203", "D213",    # wykluczają się z D211 i D212
+    "COM812",          # koliduje z formatterem (ruff format)
+    "EM101", "TRY003", # krótki komunikat w wyjątku jest czytelny
+    "DTZ007",          # daty umów nie potrzebują strefy czasowej
+]
+
+[lint.per-file-ignores]
+"main_demo.py" = ["T201"]  # print jest w porządku w skrypcie demonstracyjnym
